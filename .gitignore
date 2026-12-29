@@ -1,0 +1,23 @@
+# Secrets & environment variables (NEVER commit these!)
+.env
+.env.*
+*.env
+*.env.txt
+!.env.example
+.neon
+
+# Dependencies
+node_modules/
+
+# Local SQLite database & backups
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+.neon

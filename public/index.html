@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f2b5c" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Saibaba" />
+  <link rel="manifest" href="/manifest.json" />
+  <title>Saibaba — Astral Adhesives Wholesale Agency, Mahabubabad</title>
+  <link rel="icon" type="image/jpeg" href="/images/saibaba-logo.jpg?v=2" />
+  <link rel="apple-touch-icon" href="/images/saibaba-logo.jpg?v=2" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-root">
+    <div class="boot-screen">
+      <div class="boot-spinner"></div>
+      <p>Loading Saibaba Wholesale Portal…</p>
+    </div>
+  </div>
+
+  <!-- Toast notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modal root -->
+  <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+
+  <!-- Scripts (strict CSP: self only, no inline JS) -->
+  <script src="/icons.js"></script>
+  <script src="/app.js"></script>
+  <script src="/views/landing.js"></script>
+  <script src="/views/auth.js"></script>
+  <script src="/views/admin.js"></script>
+  <script src="/views/shop.js"></script>
+</body>
+</html>
